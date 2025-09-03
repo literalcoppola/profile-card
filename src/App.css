@@ -1,38 +1,147 @@
-.App {
-  text-align: center;
+/* Importar fontes do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@400;700&display=swap');
+
+/* Estilização geral do body */
+body {
+  margin: 0;
+  padding: 0;
+  /* Imagem de fundo para a página toda */
+  background-image: url('https://images.unsplash.com/photo-1755429518361-1d6060edcf3c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Roboto', sans-serif;
+  color: #333;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Container principal com Flexbox */
+.container {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  min-height: 80vh;
+  padding: 40px;
+  gap: 70px;
+  flex-wrap: wrap;
+}
+
+/* Estilização da seção do formulário */
+.form-section {
+  flex: 1;
+  max-width: 550px;
+  padding: 90px;
+  background-color: rgba(255, 236, 185, 0.9); /* Fundo branco semi-transparente */
+  border-radius: 85px;
+  box-shadow: 0 6px 12px rgba(255, 185, 34, 0.15);
+}
+
+.form-section h2 {
+  text-align: center;
+  color: #2c3e50; /* Azul escuro */
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.form-section label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #34495e; /* Variação do azul escuro */
+}
+
+.form-section input,
+.form-section textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #bdc3c7; /* Cinza neutro para bordas */
+  border-radius: 20px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.form-section input:focus,
+.form-section textarea:focus {
+  border-color: #ae6427; /* Verde para foco */
+  outline: none;
+}
+
+.form-section textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.form-section button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #ae6427; /* Verde */
   color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+.form-section button:hover {
+  background-color: #864f22; /* Verde mais escuro no hover */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Estilização da seção do cartão */
+.card-section {
+  flex: 1;
+  max-width: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-card {
+  width: 520px;
+  background-color: rgba(255, 236, 185, 0.9); /* Cinza claro */
+  border-radius: 80px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  text-align: center;
+  position: relative;
+}
+
+.banner {
+  height: 50px;
+  /* Imagem de fundo para a faixa superior do cartão */
+  background-image: url('https://source.unsplash.com/random/320x120/?gradient');
+  background-size: cover;
+  background-position: center;
+}
+
+.profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 5px solid #ecf0f1; /* Borda combinando com o cartão */
+  margin-top: -60px;
+  object-fit: cover;
+}
+
+.profile-card h3 {
+  margin: 10px 0 5px;
+  font-family: 'Playfair Display', serif;
+  color: #2c3e50; /* Azul escuro */
+  font-size: 30px;
+}
+
+.profile-card .title {
+  margin: 0;
+  color: #864f22; /* Cinza médio */
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.profile-card .bio {
+  padding: 15px 20px;
+  color: #864f22; /* Variação do azul escuro */
+  font-size: 14px;
+  line-height: 1.5;
 }
